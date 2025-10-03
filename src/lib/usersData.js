@@ -11,7 +11,7 @@ let users = [
     id: "2",
     name: "Jane Smith",
     role: "Backend Developer",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop&crop=face",
     skills: ["Node.js", "Python", "SQL"]
   },
   {
